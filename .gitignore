@@ -1,0 +1,32 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
+
+# IDEs
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Build output
+out/
+build/
+dist/
+*.class
+*.jar
+*.exe
+*.msi
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and local state
+*.log
+.linux_command_file_manager_undo.log
