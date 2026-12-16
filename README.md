@@ -93,6 +93,21 @@ The application icon and file-type images are stored in `src/main/resources/asse
 - Keep backups of important files before performing large-scale file operations.
 
 
+## Windows Security Notice
+
+OneClick File Sorter is currently distributed without a
+verified code-signing certificate.
+As a result, Windows SmartScreen may display an
+"Unknown publisher" or similar warning when launching
+the installer.
+
+This warning can occur with unsigned software and does
+not by itself indicate that the application is malicious.
+Download the application only from this official GitHub
+repository and review the file before running it.
+The application is provided as-is.
+
+
 ## Repository contents
 
 ```text
