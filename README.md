@@ -83,12 +83,15 @@ java -jar target/oneclick-file-sorter-1.0.0.jar
 
 The application icon and file-type images are stored in `src/main/resources/assets`.
 
-## Safety notes
+
+## Safety Notes
 
 - Review the selected folder before running bulk organization actions.
-- The `rm` command permanently deletes the selected file or directory after confirmation; it does not send it to the Recycle Bin.
-- Other delete/duplicate-removal flows may use Windows Recycle Bin behavior, depending on the operation.
-- Keep a backup of important files before bulk file operations.
+- The `rm` command moves the selected file or directory to the Windows Recycle Bin after confirmation.
+- File deletion and duplicate-removal operations use the application's supported deletion behavior.
+- Review copy and move previews before confirming bulk operations.
+- Keep backups of important files before performing large-scale file operations.
+
 
 ## Repository contents
 
@@ -114,6 +117,13 @@ OneClick-File-Sorter/
 
 Designed and developed by **Alok**.
 
+
 ## License
 
-No license has been added yet. Add a license file before accepting contributions or granting others reuse rights.
+Copyright (c) 2026 Alok. All rights reserved.
+
+This project is publicly available for viewing and evaluation.
+No permission is granted to copy, modify, redistribute, or
+commercially use this software without prior written permission
+from the copyright owner.
+
